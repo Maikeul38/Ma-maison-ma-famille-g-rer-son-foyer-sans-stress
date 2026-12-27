@@ -1,70 +1,70 @@
 # Ma maison, ma famille : gérer son foyer sans stress
 
-**Le guide pratique pour optimiser le temps, les tâches, le budget et l’organisation familiale.**
+**Des conseils simples pour organiser ta maison et la vie de ta famille, sans te compliquer la vie.**
 
 ## Introduction
 
-Un foyer bien organisé ne signifie pas une maison parfaitement propre, des repas toujours équilibrés ou des enfants toujours sages. Cela signifie simplement que la vie quotidienne est plus facile à anticiper, à répartir et à ajuster.
+Tu n’as pas besoin d’une maison parfaitement propre, de repas toujours équilibrés ou d’enfants toujours sages pour bien vivre ensemble. L’essentiel est que la vie quotidienne soit plus facile à anticiper, à répartir et à ajuster.
 
-Beaucoup de familles accumulent les tâches sans les voir : penser aux courses, se rappeler les rendez-vous, préparer les affaires scolaires, vérifier les factures ou deviner ce dont tout le monde a besoin. Cette charge invisible fatigue souvent autant que les tâches elles-mêmes.
+Souvent, ce qui fatigue le plus, ce n’est pas seulement le ménage. C’est aussi d’avoir tout en tête : les courses, les rendez-vous, les affaires scolaires, les factures et les besoins de chacun.
 
-Ce livre vous propose une méthode simple pour :
+Dans ce livre, je te propose des astuces simples pour :
 
-- réduire la charge mentale ;
-- répartir les responsabilités sans se surcharger ;
-- gagner du temps dans les gestes quotidiens ;
-- mieux maîtriser le budget ;
+- alléger ta charge mentale ;
+- répartir les tâches sans te surcharger ;
+- gagner du temps au quotidien ;
+- mieux suivre ton budget ;
 - créer des routines réalistes ;
 - traverser les imprévus avec moins de stress.
 
-L’objectif n’est pas de tout optimiser d’un coup. Commencez par une ou deux actions, observez leurs effets, puis ajustez. Un foyer fonctionne mieux lorsqu’il est **simple, visible et partagé**.
+Inutile de tout changer d’un coup. Commence avec une ou deux astuces, regarde ce qui fonctionne, puis ajuste. Un foyer fonctionne mieux quand il est **simple, visible et partagé**.
 
 ## Sommaire
 
-1. Faire le diagnostic de son foyer
-2. Répartir les rôles et les responsabilités
-3. Organiser les tâches et le calendrier familial
-4. Gérer le budget, l’énergie et l’eau
-5. Optimiser le rangement et l’utilisation de la maison
-6. Anticiper les imprévus et les périodes difficiles
-7. Améliorer la communication et la coopération en famille
-8. Créer des routines simples qui durent
+1. Fais le point sur ton foyer
+2. Répartis les rôles et les responsabilités
+3. Organise les tâches et le calendrier familial
+4. Gère ton budget, l’énergie et l’eau
+5. Optimise le rangement et ta maison
+6. Anticipe les imprévus
+7. Mieux communiquer en famille
+8. Crée des routines qui durent
 
 ---
 
-## Chapitre 1 — Faire le diagnostic de son foyer
+## Chapitre 1 — Fais le point sur ton foyer
 
-### L’objectif
+### Pourquoi faire le point ?
 
-Avant de changer les habitudes, il faut comprendre ce qui se passe réellement. Le diagnostic évite de mettre en place une organisation trop compliquée ou inadaptée à la vie de la famille.
+Avant de changer tes habitudes, regarde ce qui se passe vraiment. Cela t’évite de mettre en place une organisation trop compliquée ou qui ne correspond pas à ta vie.
 
 ### La méthode en quatre étapes
 
-**1. Observez une semaine ordinaire.**
+**1. Observe une semaine normale.**
 
-Notez les tâches qui reviennent, les moments de désorganisation et les dépenses importantes. Inutile de tout enregistrer parfaitement : quelques notes suffisent pour repérer les tendances.
+Note les tâches qui reviennent, les moments où tu te désorganises et les dépenses importantes. Inutile de tout noter parfaitement : quelques notes suffisent pour voir les tendances.
 
-**2. Relevez la charge invisible.**
+**2. Repère la charge invisible.**
 
-Demandez-vous qui pense aux courses, qui vérifie les échéances, qui anticipe les besoins et qui rappelle les autres. Cette tâche mentale doit être comptée au même titre qu’une tâche physique.
+Demande-toi qui pense aux courses, qui vérifie les échéances, qui anticipe les besoins et qui rappelle les autres. Cette charge mentale compte autant qu’une tâche physique.
 
-**3. Identifiez les trois principales sources de friction.**
+**3. Repère les trois principales sources de friction.**
 
 Elles peuvent être :
 
 - des tâches toujours portées par la même personne ;
 - des horaires mal coordonnés ;
 - des dépenses difficiles à suivre ;
-- un rangement qui ne correspond pas aux usages ;
+- un rangement qui ne correspond pas à tes usages ;
 - des imprévus qui perturbent toute la semaine.
 
-**4. Choisissez trois priorités.**
+**4. Choisis trois priorités.**
 
-Ne cherchez pas à résoudre tous les problèmes simultanément. Par exemple : mieux répartir les courses, préparer le calendrier de la semaine et réduire les achats impulsifs.
+Ne cherche pas à résoudre tous les problèmes en même temps. Par exemple : mieux répartir les courses, préparer le calendrier de la semaine et éviter les achats impulsifs.
 
 ### Exemple
 
-Une famille constate que les courses sont souvent faites en dernier moment. Le diagnostic montre trois problèmes : personne ne connaît les stocks, les listes sont dispersées et les horaires ne permettent pas de faire les courses sereinement. La solution sera donc collective : une liste commune, un inventaire rapide et un créneau fixe.
+Dans une famille, les courses sont souvent faites à la dernière minute. Le problème peut venir de trois choses : personne ne connaît les stocks, les listes sont dispersées et les horaires ne permettent pas de faire les courses calmement. La solution peut être collective : une liste commune, un inventaire rapide et un créneau fixe.
 
 ### Checklist du diagnostic
 
@@ -73,39 +73,39 @@ Une famille constate que les courses sont souvent faites en dernier moment. Le d
 - [ ] J’ai relevé trois sources de friction.
 - [ ] J’ai choisi trois priorités réalistes.
 
-> **À retenir :** un bon diagnostic ne cherche pas à accuser. Il cherche à comprendre.
+> **À retenir :** ce diagnostic ne sert pas à accuser. Il sert à comprendre.
 
 ---
 
-## Chapitre 2 — Répartir les rôles et les responsabilités
+## Chapitre 2 — Répartis les rôles et les responsabilités
 
 ### L’objectif
 
-Répartir les tâches ne consiste pas seulement à dire « celui qui a le temps le fait ». Il faut tenir compte du temps disponible, des compétences, des contraintes et de la charge globale de chacun.
+Répartir les tâches ne veut pas dire : « celui qui a le temps le fait ». Il faut aussi tenir compte du temps disponible, des contraintes et de la charge globale de chacun.
 
-### Classer les tâches
+### Classe les tâches
 
-Commencez par une liste complète, puis classez les tâches en quatre catégories :
+Commence par une liste complète, puis classe les tâches en quatre catégories :
 
 - **Quotidiennes :** repas, linge, nettoyage rapide, animaux.
 - **Hebdomadaires :** courses, lessive, changement des draps.
 - **Mensuelles ou ponctuelles :** factures, entretien, démarches administratives.
 - **Imprévues :** réparation, visite, urgence, aide à un proche.
 
-### Répartir sans se surcharger
+### Répartis sans te surcharger
 
-Pour chaque tâche, définissez :
+Pour chaque tâche, note :
 
 - **un responsable principal**, qui veille à sa réalisation ;
 - **un remplaçant**, surtout pour les tâches importantes ;
 - **une fréquence claire** ;
 - **un moment ou une échéance**.
 
-Les enfants peuvent participer selon leur âge : mettre la table, ranger ses affaires, arroser une plante ou préparer son sac. L’objectif est l’autonomie progressive, pas la performance.
+Les enfants peuvent participer selon leur âge : mettre la table, ranger ses affaires, arroser une plante ou préparer son sac. L’objectif est de gagner en autonomie, pas d’être parfait.
 
-### Éviter les tâches toujours déléguées
+### Évite de tout porter seul ou seule
 
-Si une tâche reste toujours sur la même personne, mettez en place un tour de rôle. Les tâches désagréables comme les toilettes, les factures ou les lessives peuvent être alternées pour préserver l’équité.
+Si une tâche reste toujours sur la même personne, mets en place un tour de rôle. Les tâches désagréables, comme les toilettes, les factures ou les lessives, peuvent être alternées pour préserver l’équité.
 
 ### Exemple de tableau
 
@@ -124,42 +124,42 @@ Si une tâche reste toujours sur la même personne, mettez en place un tour de r
 - [ ] Les enfants ont des responsabilités adaptées à leur âge.
 - [ ] La répartition sera revue chaque mois.
 
-> **À retenir :** une responsabilité claire vaut mieux qu’une aide occasionnelle.
+> **À retenir :** une responsabilité claire vaut mieux qu’une aide de dernière minute.
 
 ---
 
-## Chapitre 3 — Organiser les tâches et le calendrier familial
+## Chapitre 3 — Organise les tâches et le calendrier familial
 
 ### L’objectif
 
-Un calendrier partagé réduit les oublis et les contradictions. Il doit être unique, accessible et suffisamment simple pour être consulté tous les jours.
+Un calendrier partagé évite les oublis et les contradictions. Il doit être unique, accessible et assez simple pour être consulté tous les jours.
 
-### Choisir un support unique
+### Choisis un support unique
 
-Vous pouvez utiliser un calendrier papier dans la cuisine ou un calendrier numérique partagé. L’essentiel est que tous les membres concernés voient la même information.
+Tu peux utiliser un calendrier papier dans la cuisine ou un calendrier numérique partagé. L’essentiel est que tous les membres concernés voient la même information.
 
-Inscrivez-y :
+Inscris-y :
 
 - les rendez-vous et les horaires de travail ;
 - les activités scolaires et extrascolaires ;
-- les courses et les repas si cela vous aide ;
+- les courses et les repas si cela t’aide ;
 - les tâches importantes avec leur responsable ;
 - les échéances de factures ou d’entretien.
 
-### Tenir une réunion hebdomadaire de quinze minutes
+### Fais un point de quinze minutes chaque semaine
 
-Chaque semaine, choisissez un moment calme et répondez à quatre questions :
+Choisis un moment calme et réponds à quatre questions :
 
 1. Qu’est-ce qui est prévu cette semaine ?
 2. Qu’est-ce qui risque de poser problème ?
-3. Quelle tâche doit être anticipée ?
+3. Quelle tâche faut-il anticiper ?
 4. Quels sont les trois objectifs prioritaires ?
 
-Terminez en vérifiant que chaque tâche a un responsable et une échéance.
+Termine en vérifiant que chaque tâche a un responsable et une échéance.
 
-### Prévoir de la marge
+### Garde de la marge
 
-Ne remplissez pas chaque minute. Gardez environ **20 % de temps libre** pour les imprévus. Une semaine surchargée crée souvent des reports en cascade.
+Ne remplis pas chaque minute. Garde environ **20 % de temps libre** pour les imprévus. Une semaine trop remplie crée souvent des reports en cascade.
 
 ### Exemple de routine du dimanche
 
@@ -176,30 +176,30 @@ Ne remplissez pas chaque minute. Gardez environ **20 % de temps libre** pour les
 - [ ] Trois priorités maximum sont choisies.
 - [ ] Une marge pour les imprévus est conservée.
 
-> **À retenir :** un calendrier utile est celui que toute la famille consulte réellement.
+> **À retenir :** un calendrier utile est celui que toute la famille consulte vraiment.
 
 ---
 
-## Chapitre 4 — Gérer le budget, l’énergie et l’eau
+## Chapitre 4 — Gère ton budget, l’énergie et l’eau
 
 ### L’objectif
 
-Optimiser le budget ne signifie pas se priver. Cela signifie comprendre où vont l’argent et les ressources, puis choisir quelques actions durables.
+Gérer ton budget ne veut pas dire te priver. Il s’agit de comprendre où vont ton argent et tes ressources, puis de choisir quelques actions qui durent.
 
-### Connaître les flux
+### Regarde où vont ton argent et tes ressources
 
-Commencez par distinguer :
+Commence par distinguer :
 
-- **les revenus** ;
-- **les dépenses fixes** : logement, assurance, abonnement, crédit ;
-- **les dépenses variables** : alimentation, transports, loisirs ;
-- **les dépenses irrégulières** : santé, vêtements, réparations, vacances.
+- **tes revenus** ;
+- **tes dépenses fixes** : logement, assurance, abonnement, crédit ;
+- **tes dépenses variables** : alimentation, transports, loisirs ;
+- **tes dépenses irrégulières** : santé, vêtements, réparations, vacances.
 
-Pendant quatre semaines, notez les dépenses sans chercher à être parfait. Une application, un tableau ou un carnet peuvent convenir.
+Pendant quatre semaines, note tes dépenses sans chercher à être parfait. Une application, un tableau ou un carnet peuvent convenir.
 
-### Créer un budget lisible
+### Crée un budget simple
 
-Utilisez quelques catégories plutôt qu’une liste trop précise :
+Utilise quelques catégories plutôt qu’une liste trop précise :
 
 - logement et charges ;
 - alimentation ;
@@ -208,19 +208,19 @@ Utilisez quelques catégories plutôt qu’une liste trop précise :
 - loisirs ;
 - imprévus et épargne.
 
-Prévoyez une petite marge pour les dépenses impossibles à anticiper. Une épargne de précaution peut commencer par un montant modeste, puis augmenter progressivement.
+Garde une petite marge pour les dépenses impossibles à anticiper. Une épargne de précaution peut commencer avec un montant modeste, puis augmenter progressivement.
 
-### Agir sur trois leviers
+### Agis sur trois leviers
 
-**Alimentation :** planifiez quelques repas, utilisez les restes et faites les courses avec une liste.
+**Alimentation :** planifie quelques repas, utilise les restes et fais les courses avec une liste.
 
-**Énergie et eau :** repérez les usages fréquents : appareils en veille, douches longues, lave-linge peu rempli. Choisissez deux habitudes à modifier, pas dix.
+**Énergie et eau :** repère les usages fréquents : appareils en veille, douches longues, lave-linge peu rempli. Choisis deux habitudes à modifier, pas dix.
 
-**Contrats et abonnements :** vérifiez une fois par an les offres, les assurances et les services inutilisés.
+**Contrats et abonnements :** vérifie une fois par an les offres, les assurances et les services inutilisés.
 
 ### Exemple de revue mensuelle
 
-Une fois par mois, consacrez quinze minutes à comparer le budget prévu et réel. Choisissez une seule action pour le mois suivant : réduire les livraisons de repas, renégocier un abonnement ou préparer davantage de repas à la maison.
+Une fois par mois, consacre quinze minutes à comparer ton budget prévu et réel. Choisis une seule action pour le mois suivant : réduire les livraisons de repas, renégocier un abonnement ou préparer davantage de repas à la maison.
 
 ### Checklist budgétaire
 
@@ -234,38 +234,38 @@ Une fois par mois, consacrez quinze minutes à comparer le budget prévu et rée
 
 ---
 
-## Chapitre 5 — Optimiser le rangement et l’utilisation de la maison
+## Chapitre 5 — Optimise le rangement et ta maison
 
 ### L’objectif
 
-Bien ranger ne consiste pas à accumuler des boîtes. Il s’agit de rendre les objets accessibles au moment où on en a besoin.
+Bien ranger ne veut pas dire accumuler des boîtes. Il s’agit de rendre les objets accessibles au moment où tu en as besoin.
 
-### Commencer par les usages
+### Commence par les usages
 
-Observez les passages quotidiens :
+Observe les passages quotidiens :
 
 - les clés et les chaussures près de l’entrée ;
 - les affaires scolaires près du bureau ou de l’entrée ;
 - les produits ménagers près de leur lieu d’utilisation ;
 - les documents importants dans un emplacement sûr et identifiable.
 
-Chaque objet devrait avoir une place **proche de son usage**.
+Chaque objet devrait avoir une place **près de son usage**.
 
-### Faire le tri par catégorie
+### Fais le tri par catégorie
 
-Plutôt que de vider une pièce entière, traitez une catégorie à la fois : livres, vêtements, papiers, ustensiles. Séparez ce que vous gardez, donnez, vendez ou jetez selon les règles locales.
+Plutôt que de vider une pièce entière, traite une catégorie à la fois : livres, vêtements, papiers, ustensiles. Sépare ce que tu gardes, donnes, vends ou jettes selon les règles locales.
 
-N’achetez pas de nouveaux rangements avant d’avoir réduit le volume inutile.
+N’achète pas de nouveaux rangements avant d’avoir réduit le volume inutile.
 
-### Simplifier l’entretien
+### Simplifie l’entretien
 
-Instaurez une remise en ordre de dix à quinze minutes le soir. Chacun range ce qu’il a utilisé. Cette routine courte évite l’accumulation.
+Instaure une remise en ordre de dix à quinze minutes le soir. Chacun range ce qu’il a utilisé. Cette routine courte évite l’accumulation.
 
 Pour les objets qui entrent et sortent régulièrement, une règle simple peut aider : **un objet entrant nécessite de réévaluer un objet existant**, surtout pour les vêtements et les jouets.
 
 ### Exemple : l’entrée de la maison
 
-Placez des crochets pour les vestes, un bac pour les clés et un endroit défini pour les chaussures. Ajoutez une petite corbeille pour le courrier à traiter. En dix minutes chaque soir, chacun remet ses affaires à leur place.
+Place des crochets pour les vestes, un bac pour les clés et un endroit défini pour les chaussures. Ajoute une petite corbeille pour le courrier à traiter. En dix minutes chaque soir, chacun remet ses affaires à leur place.
 
 ### Checklist de rangement
 
@@ -279,15 +279,15 @@ Placez des crochets pour les vestes, un bac pour les clés et un endroit défini
 
 ---
 
-## Chapitre 6 — Anticiper les imprévus et les périodes difficiles
+## Chapitre 6 — Anticipe les imprévus
 
 ### L’objectif
 
-On ne peut pas tout prévoir, mais on peut réduire l’impact des événements courants : maladie, panne, absence d’un parent, fermeture d’école ou dépense inattendue.
+Tu ne peux pas tout prévoir, mais tu peux réduire l’impact des événements courants : maladie, panne, absence d’un parent, fermeture d’école ou dépense inattendue.
 
-### Identifier les risques probables
+### Identifie les risques probables
 
-Dressez une liste courte des situations qui perturbent le plus votre foyer :
+Dresse une liste courte des situations qui perturbent le plus ton foyer :
 
 - une personne malade ;
 - une panne de voiture ou d’appareil ;
@@ -295,11 +295,11 @@ Dressez une liste courte des situations qui perturbent le plus votre foyer :
 - une dépense imprévue ;
 - un retard ou une annulation.
 
-Pour chacune, notez une solution de secours réaliste.
+Pour chacune, note une solution de secours réaliste.
 
-### Préparer un kit d’imprévus
+### Prépare un kit d’imprévus
 
-Selon votre situation, ce kit peut contenir :
+Selon ta situation, ce kit peut contenir :
 
 - les contacts utiles ;
 - les documents importants dans un endroit sécurisé ;
@@ -307,18 +307,18 @@ Selon votre situation, ce kit peut contenir :
 - les coordonnées d’un voisin ou d’un proche ;
 - un plan B pour les repas, les trajets ou la garde.
 
-Ne stockez pas inutilement de grandes quantités : préparez surtout ce qui correspond à vos risques réels.
+Ne stocke pas inutilement de grandes quantités : prépare surtout ce qui correspond à tes risques réels.
 
-### Gérer la charge mentale pendant une crise
+### Simplifie pendant une période difficile
 
-Pendant une période difficile, simplifiez :
+Pendant une crise :
 
-- limitez les tâches non essentielles ;
-- demandez une aide précise plutôt qu’une aide vague ;
-- répartissez les décisions urgentes ;
-- prévoyez un point court chaque jour pour faire le point.
+- limite les tâches non essentielles ;
+- demande une aide précise plutôt qu’une aide vague ;
+- répartis les décisions urgentes ;
+- fais un point court chaque jour.
 
-Après l’événement, faites un court retour d’expérience : qu’est-ce qui a bien fonctionné ? Qu’est-ce qui manque ? Quelle petite amélioration pouvez-vous faire ?
+Après l’événement, fais un court retour d’expérience : qu’est-ce qui a bien fonctionné ? Qu’est-ce qui manque ? Quelle petite amélioration peux-tu faire ?
 
 ### Checklist d’anticipation
 
@@ -332,15 +332,15 @@ Après l’événement, faites un court retour d’expérience : qu’est-ce qui
 
 ---
 
-## Chapitre 7 — Améliorer la communication et la coopération en famille
+## Chapitre 7 — Mieux communiquer en famille
 
 ### L’objectif
 
-Beaucoup de tensions viennent moins des tâches que de leur interprétation : « je fais tout », « personne ne voit », « on ne me laisse pas faire ». Des échanges courts et factuels empêchent ces sensations de s’installer.
+Beaucoup de tensions viennent des tâches, mais aussi de ce qu’on en comprend : « je fais tout », « personne ne voit », « on ne me laisse pas faire ». Des échanges courts et factuels peuvent éviter ces sensations.
 
-### Tenir un point familial régulier
+### Fais un point familial régulier
 
-Une fois par semaine, consacrez quinze minutes à :
+Une fois par semaine, consacre quinze minutes à :
 
 - ce qui a bien fonctionné ;
 - ce qui a été difficile ;
@@ -348,9 +348,9 @@ Une fois par semaine, consacrez quinze minutes à :
 
 Chacun peut proposer une idée. Les enfants aussi, selon leur âge.
 
-### Parler des faits plutôt que des intentions
+### Parle des faits, pas des intentions
 
-Préférez :
+Préfère :
 
 > « Les courses n’ont pas été faites deux fois cette semaine. Peux-tu prendre en charge les prochaines ? »
 
@@ -358,19 +358,19 @@ Préférez :
 
 > « Tu ne t’intéresses jamais à la maison. »
 
-Décrivez la situation, exprimez votre besoin et demandez une action concrète.
+Décris la situation, dis ce dont tu as besoin et demande une action concrète.
 
-### Écouter et reformuler
+### Écoute et reformule
 
-Avant de répondre, reformulez : « Si je comprends bien, tu es fatigué parce que… » Cela permet de vérifier la compréhension et de désamorcer le désaccord.
+Avant de répondre, reformule : « Si je comprends bien, tu es fatigué parce que… » Cela permet de vérifier que tu as bien compris et de désamorcer le désaccord.
 
-### Reconnaître les efforts
+### Remercie les efforts
 
 Un merci précis renforce la coopération : « Merci d’avoir pris les courses sans me le demander. » La reconnaissance doit concerner les efforts réels, pas seulement les résultats parfaits.
 
 ### En cas de conflit
 
-Faites une pause si les échanges sont trop tendus. Reprenez avec trois questions :
+Fais une pause si les échanges sont trop tendus. Reprends avec trois questions :
 
 1. Quel est le problème concret ?
 2. Quel est le besoin de chaque personne ?
@@ -388,24 +388,24 @@ Faites une pause si les échanges sont trop tendus. Reprenez avec trois question
 
 ---
 
-## Chapitre 8 — Créer des routines simples qui durent
+## Chapitre 8 — Crée des routines qui durent
 
 ### L’objectif
 
-Une routine durable demande peu de décision et s’appuie sur un moment déjà existant. Il vaut mieux deux routines fiables que dix routines abandonnées.
+Une routine durable demande peu de décision et s’appuie sur un moment déjà existant. Mieux vaut deux routines fiables que dix routines abandonnées.
 
-### Choisir une routine ancrée
+### Choisis une routine ancrée
 
-Associez la nouvelle habitude à un moment existant :
+Associe la nouvelle habitude à un moment existant :
 
 - après le dîner, ranger la table ;
 - après le retour de l’école, vider les sacs ;
 - le samedi matin, vérifier le calendrier ;
 - le dernier jour du mois, faire le point sur les factures.
 
-### Rendre la routine facile
+### Rends la routine facile
 
-Préparez le matériel à l’avance, gardez les objets à portée de main et simplifiez les étapes. Si une routine demande trop d’énergie, réduisez-la.
+Prépare le matériel à l’avance, garde les objets à portée de main et simplifie les étapes. Si une routine demande trop d’énergie, réduis-la.
 
 ### Exemple de routine du soir
 
@@ -417,11 +417,11 @@ Préparez le matériel à l’avance, gardez les objets à portée de main et si
 
 Chacun participe à sa part. L’objectif est de terminer avec un début de journée plus calme.
 
-### Suivre sans se juger
+### Suis sans te juger
 
-Utilisez une case à cocher ou un petit tableau. Si une routine est manquée, ne la compensez pas par une journée entière de culpabilité : reprenez simplement le lendemain.
+Utilise une case à cocher ou un petit tableau. Si une routine est manquée, ne la compense pas par une journée entière de culpabilité : reprends simplement le lendemain.
 
-Après deux semaines, demandez :
+Après deux semaines, demande-toi :
 
 - est-ce utile ?
 - est-ce trop long ?
@@ -439,27 +439,27 @@ Après deux semaines, demandez :
 
 ---
 
-## Conclusion — Votre plan de départ en 30 jours
+## Conclusion — Ton plan de départ en 30 jours
 
-### Semaine 1 : comprendre
+### Semaine 1 : comprends
 
-Faites le diagnostic, listez les tâches et choisissez trois priorités.
+Fais le point, liste les tâches et choisis trois priorités.
 
-### Semaine 2 : répartir et planifier
+### Semaine 2 : répartis et planifie
 
-Attribuez les responsables, mettez en place le calendrier partagé et tenez votre premier point hebdomadaire.
+Attribue les responsables, mets en place le calendrier partagé et tiens ton premier point hebdomadaire.
 
-### Semaine 3 : simplifier
+### Semaine 3 : simplifie
 
-Choisissez une action budgétaire et une zone de rangement à améliorer.
+Choisis une action budgétaire et une zone de rangement à améliorer.
 
-### Semaine 4 : consolider
+### Semaine 4 : consolide
 
-Installez une ou deux routines, préparez un plan B pour un imprévu et faites une revue de ce qui fonctionne.
+Installe une ou deux routines, prépare un plan B pour un imprévu et fais une revue de ce qui fonctionne.
 
-À la fin du mois, gardez ce qui vous fait gagner du temps ou du calme, modifiez ce qui est trop lourd et abandonnez ce qui n’apporte rien.
+À la fin du mois, garde ce qui te fait gagner du temps ou du calme, modifie ce qui est trop lourd et abandonne ce qui n’apporte rien.
 
-**Un foyer optimisé n’est pas un foyer parfait. C’est un foyer où chacun sait ce qu’il doit faire, où les informations sont partagées et où les imprévus sont plus faciles à absorber.**
+**Un foyer bien organisé n’est pas un foyer parfait. C’est un foyer où chacun sait ce qu’il doit faire, où les informations sont partagées et où les imprévus sont plus faciles à absorber.**
 
 ---
 
