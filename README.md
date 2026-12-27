@@ -2,4 +2,6 @@
 
 Guide pratique pour optimiser l’organisation d’un foyer familial : temps, tâches, budget, rangement et routines.
 
-Livre numérique en cours de rédaction.
+[Lire le livre numérique](LIVRE.md)
+
+Huit chapitres, des méthodes pratiques et des checklists pour organiser le foyer familial.
