@@ -1,7 +1,9 @@
 # Ma maison, ma famille : gérer son foyer sans stress
 
-Guide pratique pour optimiser l’organisation d’un foyer familial : temps, tâches, budget, rangement et routines.
+Guide pratique pour les familles monoparentales : organisation, budget, temps de garde et routines.
 
-[Lire le livre](LIVRE.md) · [Télécharger le PDF](LIVRE.pdf)
+- [Lire le livre](LIVRE.md)
+- [Télécharger le PDF — 100 pages](LIVRE.pdf)
+- [Bonus téléchargeables](bonus/)
 
-Huit chapitres, des méthodes pratiques et des checklists pour organiser le foyer familial.
+Le livre comprend 22 chapitres et 50 modèles à remplir.
